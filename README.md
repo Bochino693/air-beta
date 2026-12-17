@@ -25,7 +25,7 @@ Aventura nos céus: decole da pista, passe por dentro dos arcos, acerte os alvos
 4. Escolha do **avião**: as miniaturas de todos ficam lado a lado, o volante passa de uma para outra e o botão confirma (o modelo grande gira na vitrine).
 5. Escolha do **cenário**: a tela mostra a foto grande do cenário, com zoom lento, o nome, uma frase e o som daquele lugar.
 6. Partida de **3 minutos** (muda nas configurações), sem vidas: só pontos e tempo. Bater só deixa o veículo meio transparente por um instante.
-7. **Festa de chegada** própria do jogo e depois o resultado com estrelas. No modo livre o volante escolhe *Menu / De novo / Próxima* e o botão confirma; no modo ficha volta sozinho para o menu. Se ninguém apertar nada, depois de 15 s o jogo volta para a **vitrine**.
+7. **Festa de chegada** própria do jogo e depois o resultado com estrelas. O volante escolhe *Menu / De novo / Próxima* (no modo ficha: *Sair / De novo / Próxima*) e o botão confirma. **No modo ficha, De novo e Próxima pedem uma ficha nova** (aparece "Insira a ficha para jogar!"; colocou a ficha, o botão já fica em Próxima). Se ninguém apertar nada, aparece "Voltando ao início em N" e depois de 15 s o jogo volta para a **vitrine**.
 
 Se a criança não apertar nada, cada escolha confirma sozinha em `TEMPO_ESCOLHA` segundos (10).
 
